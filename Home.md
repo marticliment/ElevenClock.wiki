@@ -13,12 +13,12 @@ Have a customizable clock on your secondary displays. When Microsoft's engineers
 ❗❗❗UNDER CONSTRUCTION❗❗❗
 
 ## Table of contents
- - [Home]()
- - [Features]()
- - [Configurations]()
- - [Installation]()
- - [Legacy installation]()
- - [Running the source code]()
- - [Building from source]()
- - [Translating ElevenClock]()
-   - [Currently supported languages]()
+ - [Home](https://github.com/martinet101/ElevenClock/wiki/)
+ - [Features](https://github.com/martinet101/ElevenClock/wiki/features)
+ - [Configurations](https://github.com/martinet101/ElevenClock/wiki/confs)
+ - [Installation](https://github.com/martinet101/ElevenClock/wiki/installation)
+ - [Legacy installation](https://github.com/martinet101/ElevenClock/wiki/installation#legacy-installation)
+ - [Running the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
+ - [Building from source](https://github.com/martinet101/ElevenClock/wiki/build-from-source)
+ - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/translating)
+   - [Currently supported languages](https://github.com/martinet101/ElevenClock/wiki/translating#supported-languages)
