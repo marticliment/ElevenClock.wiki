@@ -4,7 +4,7 @@ This the ElevenClock Wiki, where you will find all the useful information about 
 ❗❗❗UNDER CONSTRUCTION❗❗❗
 
 ## Table of contents
- - [Overview](#ElevenClock)
+ - [Overview](#elevenclock)
  - [Documentations](https://github.com/martinet101/ElevenClock/wiki/docs)
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
