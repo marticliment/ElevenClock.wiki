@@ -1,8 +1,4 @@
-# ElevenClock Wiki - Translating ElevenClock
-The whole point of ElevenClock is to have a customizable clock on your Windows 11 taskbars. When Microsoft's engineers were creating Windows 11, they forgot to add a clock on the secondary screen taskbar. So I did that. ElevenClock was an app designed to return this functionality, but it has evolved and it can now replace your system clock also in order to let you customize it, like in the good old days.
-
-
-# Table of contents
+## Table of contents
  - [Home](https://github.com/martinet101/ElevenClock/wiki/)
  - [Documentations](https://github.com/martinet101/ElevenClock/wiki/Documentation)</b>
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
@@ -14,7 +10,7 @@ The whole point of ElevenClock is to have a customizable clock on your Windows 1
    - [Rules](#rules)
 
 # Translate ElevenClock
-Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are.
+Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are. On this page you will find useful information about how does the ElevenClock translation program works and how to participate on it
 
 ## Overview
 
