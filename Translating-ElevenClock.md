@@ -7,10 +7,10 @@ The whole point of ElevenClock is to have a customizable clock on your Windows 1
  - [Documentations](https://github.com/martinet101/ElevenClock/wiki/Documentation)</b>
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
- - <b>[Translating ElevenClock (You are here)](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)</b>
+ - <b>Translating ElevenClock (You are here)</b>
    - [Overview of the translation program](#translate-elevenclock)
    - [Adding a new language](#adding-a-new-language)
-   - [Updating or improving an existing translation](#updating-or-improving-an-existing -translation)
+   - [Updating or improving an existing translation](#updating-or-improving-an-existing-translation)
    - [Rules](#rules)
 
 # Translate ElevenClock
