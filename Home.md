@@ -1,8 +1,8 @@
-## ElevenClock Wiki
+# ElevenClock Wiki - Home
 
 This the ElevenClock Wiki, where you will find all the useful information about ElevenClock and its features<br>
-## Table of contents
- - <b>[Overview (You are here)](#elevenclock)</b>
+# Table of contents
+ - <b>[Home (You are here)](https://github.com/martinet101/ElevenClock/wiki)</b>
  - [Documentations](https://github.com/martinet101/ElevenClock/wiki/docs)
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
