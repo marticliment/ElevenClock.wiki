@@ -10,8 +10,8 @@ The whole point of ElevenClock is to have a customizable clock on your Windows 1
  - <b>[Translating ElevenClock (You are here)](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)</b>
    - [Overview of the translation program](#translate-elevenclock)
    - [Adding a new language](#adding-a-new-language)
-   - [Updating or improving an existing translation]()
-   - [Rules]()
+   - [Updating or improving an existing translation](#updating-or-improving-an-existing -translation)
+   - [Rules](#rules)
 
 # Translate ElevenClock
 Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are.
@@ -32,7 +32,7 @@ To translate ElevenClock to a language:
 ![image](https://user-images.githubusercontent.com/53119851/138136366-6e340c02-a94b-477f-b0c2-c892f2acd044.png)
 
 
-## Updating/improving a language translation
+## Updating or improving an existing translation
 1. Go to [this](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/lang/) folder and download the approppiate language file to update
 3. Translate every non-translated sentence in between the two `""` that you will find on every line. The non-translated sentences will be at the top of the document. Please follow the rules established in the [Rules section](#rules)
 4. In order to publish changes, you can either submit a pull request (If you know how to) or, if you don't know how to, just send me the updated file at [marticlilop@gmail.com](mailto:marticlilop@gmail.com). I'll review it and publish it with the new version.
