@@ -8,7 +8,7 @@
    - [Adding a new language](#adding-a-new-language)
    - [Updating or improving an existing translation](#updating-or-improving-an-existing-translation)
    - [Rules](#rules)
-   - [Supported languaages](#supported-languages)
+   - [Supported languages](#supported-languages)
 
 # Translating ElevenClock
 Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are. On this page you will find useful information about how does the ElevenClock translation program works and how to participate on it, because anyone can contribute here!
