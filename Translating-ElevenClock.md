@@ -8,6 +8,7 @@
    - [Adding a new language](#adding-a-new-language)
    - [Updating or improving an existing translation](#updating-or-improving-an-existing-translation)
    - [Rules](#rules)
+   - [Supported languaages](#supported-languages)
 
 # Translating ElevenClock
 Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are. On this page you will find useful information about how does the ElevenClock translation program works and how to participate on it
@@ -41,4 +42,34 @@ Example translation: (On the left the english references which SHOULD NOT be mod
  - If  you are creating a new translation, you can give you credits in a specific place (marked in the file). If you update a language file, you can also add your credits but without removing the previous one. Thi could be achieved by writing something like "Translated to Catalan by @user1 and @user2"!<br>
 ![image](https://user-images.githubusercontent.com/53119851/138136413-41046a99-f5e6-434f-8cea-7e85ee0b6238.png)
 
-
+## Supported languages
+ - Catalan
+ - Danish
+ - Dutch
+ - English
+ - Finnish
+ - French
+ - German
+ - Greek
+ - Hebrew
+ - Hungarian
+ - Indonesian
+ - Italian
+ - Japanese
+ - Korean
+ - Latvian
+ - Lithuanian
+ - Norwegian
+ - Polish
+ - Portuguese (Brazil)
+ - Portuguese (Portugal)
+ - Russian
+ - Simplified Chinese (China)
+ - Serbian
+ - Slovak
+ - Spanish
+ - Swedish
+ - Traditional Chinese (Taiwan)
+ - Turkish
+ - Ukranian
+ - Vietnamese
