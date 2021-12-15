@@ -1,4 +1,4 @@
-# Table of contents
+## Table of contents
  - [Home](https://github.com/martinet101/ElevenClock/wiki/)
  - [Documentations](https://github.com/martinet101/ElevenClock/wiki/Documentation)</b>
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
