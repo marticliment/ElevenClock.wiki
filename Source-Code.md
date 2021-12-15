@@ -2,7 +2,7 @@
  - [Home](https://github.com/martinet101/ElevenClock/wiki/)
  - [Documentations](https://github.com/martinet101/ElevenClock/wiki/Documentation)</b>
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
- - <b>[Running and building the source code (You are here)](https://github.com/martinet101/ElevenClock/wiki/source-code)</b>
+ - <b>Running and building the source code (You are here)</b>
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
 
 
