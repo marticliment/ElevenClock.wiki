@@ -2,6 +2,8 @@
  - [Home](https://github.com/martinet101/ElevenClock/wiki/)
  - [Documentation](https://github.com/martinet101/ElevenClock/wiki/Documentation)
  - <b>Installation (You are here)</b>
+    - [Overview](#elevenclock-installation)
+    - [Microsoft Store Installation](#microsoft-store-installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
 
