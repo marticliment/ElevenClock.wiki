@@ -1,16 +1,32 @@
 ## Table of contents
  - <b>Home (You are here)</b>
      - [Overview](#elevenclock)
+     - [How does it work (Nerd section)](#how-does-it-work-nerd-section)
+     - [Third-party libraries](#third-party-libraries)
  - [Documentation (Missing page)](https://github.com/martinet101/ElevenClock/wiki/Documentation)
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
  - [Running and building the source code (Missing page)](https://github.com/martinet101/ElevenClock/wiki/source-code)
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
 
 # ElevenClock
-![Eleven Clock demo](https://raw.githubusercontent.com/martinet101/ElevenClock/master/media/banner.webp)
-[![](https://img.shields.io/github/downloads/martinet101/ElevenClock/2.8/total?style=for-the-badge)]()
-![Downloads@latest](https://img.shields.io/github/downloads/martinet101/ElevenClock/latest/total?style=for-the-badge)
-![Release Version Badge](https://img.shields.io/github/v/release/martinet101/ElevenClock?style=for-the-badge)
-![Issues Badge](https://img.shields.io/github/issues/martinet101/ElevenClock?style=for-the-badge)
-![Closed Issues Badge](https://img.shields.io/github/issues-closed/martinet101/ElevenClock?color=%238256d0&style=for-the-badge)<br>
-The whole point of ElevenClock is to have a customizable clock on your Windows 11 taskbars. When Microsoft's engineers were creating Windows 11, they forgot to add a clock on the secondary screen taskbar. So I did that. ElevenClock was an app designed to return this functionality, but it has evolved and it can now replace your system clock also in order to let you customize it, like in the good old days.
+
+**First of all... What is Elevenclock?** ElevenClock is an aplication whose whole point is to have a customizable clock on your Windows 11 taskbars. When Microsoft's engineers were creating Windows 11, they forgot to add a clock on the secondary screen taskbar. So I did that. ElevenClock was an app designed to return this functionality, but it has evolved and it can now replace your system clock also in order to let you customize it, like in the good old days.
+
+In other words, ElevenClock is **A customization tool for your Windows 11 clocks**
+
+## How does it work (Nerd Section)
+Since Microsoft does not allow third-party programs to modify any taskbar section to prevent people from tweaking Windows 11, using an app like [T-Clock](https://github.com/White-Tiger/T-Clock) wouldn't have worked, because the taskbar has been entirely rewritten <b>without room for the modifications.</b>. But there are alternatives if we realize that the taskbar is nothing more than a <b>borderless frameless window set to stay on the top</b>: 
+
+Basically, ElevenClock places a Frameless Borderless transparent window over the taskbar, and it raises the window continuously to prevent the taskbar from overlaying the clock. 
+
+This is why Elevenclock can be customized and the system clock no, and also why every single function had to be reimplemented, like fullscreen hiding or following the taskbar on the top of the screen. And for positioning the clock, it is just maths. Calculating the coordinates taking in account other displays, monitor scaling variations and other stuff like that.
+
+## Third-party libraries
+
+ElevenClock has been completely made using [Python 3.9](https://www.python.org/), and it uses some open-source libraries in order to work:
+ -  [Pynput](https://github.com/moses-palmer/pynput), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
+ -  [PyWin32](https://github.com/mhammond/pywin32), bindings to the Win32 API, in order to detect full screen windows
+ -  [PySide (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventualy the First Run UI
+ -  [Psutil](https://github.com/giampaolo/psutil), to monitor ElevenClock's memory usage and prevent memory leaks
+ -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a signle .exe file
+ -  [PythonBlurBehind](https://github.com/Peticali/PythonBlurBehind), to give a nice acrylic background to the clock context menu
