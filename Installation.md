@@ -1,7 +1,7 @@
-# Table of contents
+## Table of contents
  - [Home](https://github.com/martinet101/ElevenClock/wiki/)
  - [Documentation](https://github.com/martinet101/ElevenClock/wiki/Documentation)
- - <b>[Installation (You are here)](https://github.com/martinet101/ElevenClock/wiki/installation)</b>
+ - <b>Installation (You are here)</b>
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
 
