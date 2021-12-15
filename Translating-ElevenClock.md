@@ -11,7 +11,9 @@
    - [Supported languaages](#supported-languages)
 
 # Translating ElevenClock
-Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are. On this page you will find useful information about how does the ElevenClock translation program works and how to participate on it
+Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are. On this page you will find useful information about how does the ElevenClock translation program works and how to participate on it, because anyone can contribute here!
+
+You can check the supported languages [here](#supported-languages)
 
 ## How does it work (Nerd section)
 
