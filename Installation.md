@@ -4,6 +4,7 @@
  - <b>Installation (You are here)</b>
     - [Overview](#elevenclock-installation)
     - [Microsoft Store Installation](#microsoft-store-installation)
+    - [Legacy Installation](#legacy-installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
 
@@ -20,20 +21,16 @@ This is the <b>most recommended method</b>, due to its ease and security. You wi
 4. Click on the <kbd>Install</kbd> button and wait until the installation is done. ElevenClock should start straightforward.<br>
 ![](https://somepythonthings.tk/programs/elevenclock/ms-store/store.png)
 
-## Download standalone installer
-
-MajorGeeks: [https://m.majorgeeks.com/files/details/elevenclock.html](https://m.majorgeeks.com/files/details/elevenclock.html)<br>
-SoftPedia: [https://www.softpedia.com/get/Desktop-Enhancements/Clocks-Time-Management/ElevenClock.shtml](https://www.softpedia.com/get/Desktop-Enhancements/Clocks-Time-Management/ElevenClock.shtml)<br>
-Github Releases: [https://github.com/martinet101/ElevenClock/releases/latest](https://github.com/martinet101/ElevenClock/releases/latest)<br>
-SomePythonThings: [https://www.somepythonthings.tk/programs/elevenclock/](https://www.somepythonthings.tk/programs/elevenclock/)<br>
-
 ## Legacy Installation
+This install method is useful when you want to install ElevenClock on a computer that does not have the Microsoft Store installed or that has no access to the internet. The process is _harder_ than the [Microsoft Store Installation](microsoft-store-installation), but it is still easy for an average user.
 
- 1. Download the latest version from [SomePythonThings](https://www.somepythonthings.tk/programs/elevenclock/#downloadSection) or from [Github Releases](https://github.com/martinet101/ElevenClock/releases)
- 2. Open the installer and bypass Windows Defender SmartScreen: Click on more info and then on run:<br>
-     2.1.  Click on "More info":<br>
-     ![Defender Smart Screen Installation Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen1.jpg?raw=true)<br><br>
-     2.2. Click on "Run anyway":<br>
-     ![Defender Smart Screen Run Anyway Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen2.jpg?raw=true)<br><br>
+ 1. Download ElevenClock from the one of the following sources:
+ - [MajorGeeks](https://m.majorgeeks.com/files/details/elevenclock.html)<br>
+ - [SoftPedia](https://www.softpedia.com/get/Desktop-Enhancements/Clocks-Time-Management/ElevenClock.shtml)<br>
+ - [Github Releases](https://github.com/martinet101/ElevenClock/releases/latest)<br>
+ - [SomePythonThings](https://www.somepythonthings.tk/programs/elevenclock/#downloadSection)<br>
+
+ 2. Bypass Windows Defender Smartscreen by clicking on <kbd>More Info</kbd> and then on <kbd>Run anyway</kbd><br>
+     ![Defender Smart Screen Installation Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen1.jpg?raw=true)![Defender Smart Screen Run Anyway Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen2.jpg?raw=true)<br><br>
  3. Install the program as normal:<br>![Installer](https://github.com/martinet101/ElevenClock/blob/main/media/elevenclock_7.png?raw=true)<br><br>
  4. The clock should start automatically when the installation is finished.
