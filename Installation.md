@@ -10,7 +10,7 @@
 # ElevenClock Installation
 ElevenClock is a software distributed, as most software is, prepackaged and with self-executable installers. On this page you will see the two most common installation methods and its steps.
 
-## Microsot Store installation
+## Microsoft Store installation
 This is the <b>most recommended method</b>, due to its ease and security. You will need to have the latest version of the Microsoft Store and be running Windows 11 (any version).
 
 1. Open this link: [ElevenClock - Microsoft Store](https://somepythonthings.tk/redirect/?elevenclockstore)
