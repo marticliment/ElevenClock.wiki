@@ -13,9 +13,10 @@ This is the <b>most recommended method</b>, due to its ease and security. You wi
 
 1. Open this link: [ElevenClock - Microsoft Store](https://somepythonthings.tk/redirect/?elevenclockstore)
 2. Click on the <kbd>Get it from Microsoft Store<b></b></kbd> button.
-3. A popup will appear. Click on "Open Microsoft Store"
-![https://somepythonthings.tk/programs/elevenclock/ms-store/chrome.png](https://somepythonthings.tk/programs/elevenclock/ms-store/chrome.png)
+3. A popup will appear. Click on "Open Microsoft Store" (Note that this step might not be necessary depending on the browser)
+![](https://somepythonthings.tk/programs/elevenclock/ms-store/chrome.png)
 4. Click on the <kbd>Install</kbd> button and wait until the installation is done. ElevenClock should start straightforward.
+![](https://somepythonthings.tk/programs/elevenclock/ms-store/store.png)
 
 ## Download standalone installer
 
