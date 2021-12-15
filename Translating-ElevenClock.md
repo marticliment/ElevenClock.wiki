@@ -35,7 +35,6 @@ Example translation: (On the left the english references which SHOULD NOT be mod
 1. Go to [this](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/lang/) folder and download language file which corresponds to the languge you want to update.
 2. Translate every non-translated sentence in between the quotation marks that you will find at the very end of every line. The non-translated sentences will be at the top of the document. Please follow the rules established in the [Rules section](#rules) in order to provide a functional translation.
 3. In order to publish changes, you can either submit a pull request (If you know how to) or, if you don't know how to, just send me the updated file at [marticlilop@gmail.com](mailto:marticlilop@gmail.com). I'll review it and publish it with the new version.
-<br>
 
 ## Rules:
  - Make sure **not to modify the original strings**. If this happened the translation wouldn't work at all.
