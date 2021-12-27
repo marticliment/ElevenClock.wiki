@@ -45,6 +45,7 @@ Example translation: (On the left the english references which SHOULD NOT be mod
 
 ## Supported languages
  - Catalan
+ - Czech (Čeština)
  - Danish
  - Dutch
  - English
