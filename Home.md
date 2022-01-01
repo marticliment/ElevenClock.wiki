@@ -30,3 +30,5 @@ ElevenClock has been completely made using [Python 3.9](https://www.python.org/)
  -  [Psutil](https://github.com/giampaolo/psutil), to monitor ElevenClock's memory usage and prevent memory leaks
  -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a signle .exe file
  -  [PythonBlurBehind](https://github.com/Peticali/PythonBlurBehind), to give a nice acrylic background to the clock context menu
+ - [Frameless Window](https://github.com/mustafaahci/FramelessWindow): Have nice dislogs and a nice frameless Settings window
+ - [WNFUN](https://github.com/ionescu007/wnfun): Read the Windows Notification Facility from the Win32 api
