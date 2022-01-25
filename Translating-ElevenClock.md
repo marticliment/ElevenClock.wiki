@@ -75,3 +75,4 @@ Example translation: (On the left the english references which SHOULD NOT be mod
  - Turkish
  - Ukranian
  - Vietnamese
+ - Arabic
