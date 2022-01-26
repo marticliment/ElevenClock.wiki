@@ -3,7 +3,7 @@
      - [Overview](#elevenclock)
      - [How does it work (Nerd section)](#how-does-it-work-nerd-section)
      - [Third-party libraries](#third-party-libraries)
- - [Documentation (Missing page)](https://github.com/martinet101/ElevenClock/wiki/Documentation)
+ - [Documentation](https://github.com/martinet101/ElevenClock/wiki/Documentation)
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
