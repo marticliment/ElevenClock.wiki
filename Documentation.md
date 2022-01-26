@@ -13,6 +13,7 @@
 
 # Documentation:
 On this page you'll find all the information relating to ElevenClock's capabilities, features and operation methods.
+<b>This page is still under construction</b>
 
 ## The Actual Clock
 ElevenClock's actual clock is a transparent and frameless window placed where the clock should be. The window is titleless and has the _StayOnTop_ flag enabled. Additionally, it has the <kbd>Alt-F4</kbd> key press event disabled, so the user doesn't accidentally close it. The position is calculated by adding the coordenades of the screen with their size, subtracting the clock's size. If the cock is set to th top and/or to the left, the screen width or height, respectively, is omitted in the calculations. A specific value can be set to the clock's height, as well as offsets can be added to the clock's x and y values.
