@@ -1,6 +1,12 @@
 ## Table of contents
  - [Home](https://github.com/martinet101/ElevenClock/wiki/)
  - <b>Documentation (You are here)</b>
+    - [Overview](#documentation)
+    - [The actual clock](#the-actual-clock)
+    - [Time formats](#time-formats)
+    - [Clock UI](#clock-ui)
+    - [Notification counter and focus assistant](#notification-counter-and-focus-assistant)
+    - [Clock's context menu](#clocks-context-menu)
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
@@ -30,7 +36,7 @@ If the feature is enabled, the process will check if the focus assistant is enab
 
 Those values are taken from the WNF (_Windows Notification Facility_), with the help of the scripts on WNFUN (https://github.com/ionescu007/wnfun)
 
-## The clock's context menu
+## Clock's context menu
 The Clock's context menu and the system tray menu is a QMenu modified to be transparent, with the _fluent_ graphics effect and border radius applied through the hidden Win32 APIs. The menu lets the user access the most common tools, such as:
  - ElevenClock Settings: _The name says it all_
  - Reload the clocks: _Reload all the clocks. Might be useful_
