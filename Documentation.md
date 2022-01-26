@@ -36,6 +36,11 @@ The Clock's context menu and the system tray menu is a QMenu modified to be tran
  - Reload the clocks: _Reload all the clocks. Might be useful_
  - An unclickable entry with the clock's version
  - Restart ElevenClock: _A button to restart the whole process_
- _ Hide ElevenClock
+ - Hide ElevenClock: _Hide the clocks without killing the process. Clickong on the icon tray will show them again_
+ - Screen tools: _Tools related to the current screen clock:_
+   - Blacklist this screen: _Do not show the clock on that screen anymore. This action can be reverted_
+ - Task Manager: _Since MS removed the task manager shortcut, I decided to add one here. IT just opens windows task manager_
+ - Adjust date and time: _This is inherited from the default windows clock. Shortcut to date and time settings_
+ - Notifications settings: _This is inherited from the default windows clock. Shortcut to notification settings_
 
 ### This page is under construction. You can either create it or wait until it is created. This page is (hopefully) coming soon
