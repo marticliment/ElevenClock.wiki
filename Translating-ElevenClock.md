@@ -44,6 +44,7 @@ Example translation: (On the left the english references which SHOULD NOT be mod
 ![image](https://user-images.githubusercontent.com/53119851/138136413-41046a99-f5e6-434f-8cea-7e85ee0b6238.png)
 
 ## Supported languages
+ - Arabic
  - Catalan
  - Czech (Čeština)
  - Danish
@@ -62,6 +63,7 @@ Example translation: (On the left the english references which SHOULD NOT be mod
  - Latvian
  - Lithuanian
  - Norwegian
+ - Nynorsk 
  - Polish
  - Portuguese (Brazil)
  - Portuguese (Portugal)
@@ -75,4 +77,3 @@ Example translation: (On the left the english references which SHOULD NOT be mod
  - Turkish
  - Ukranian
  - Vietnamese
- - Arabic
