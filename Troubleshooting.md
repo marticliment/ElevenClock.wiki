@@ -3,6 +3,9 @@
 **Q: Something is not working as intended / ElevenClock is crashing**<br>
 A: Reset ElevenClock. To do that, if you can launch ElevenClock Settings, scroll down to `Debugging information` and click on `Reset`. If ElevenClock is not launching or crashes, remove the folder named `.elevenclock` in your user directory.<br>
 
+**Q: The clock shows misplaced/blurry**<br>
+A: Please follow the instructions detailed [in this discussion](https://github.com/martinet101/ElevenClock/issues/409#issuecomment-1001066088)
+
 **Q: The clock shows over fullscreen**<br>
 A: Enable `Hide the clock in fullscreen mode` on the settings window, under `Clock Settings`<br>
 
