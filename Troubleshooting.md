@@ -1,7 +1,7 @@
 ## Troubleshooting
 Here you will find information related to error solving and similar
 
- - [Known Issues]()
+ - [Known Issues](#known-issues)
  - [Common Problems](#common-problems)
 
 ## Known Issues
