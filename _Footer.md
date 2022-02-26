@@ -1,1 +1,1 @@
-<br><br><b>ElevenClock - The SomePythonThings Project - Martí Climent<b>
+<b>ElevenClock - The SomePythonThings Project - Martí Climent<b>
