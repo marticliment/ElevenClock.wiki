@@ -7,6 +7,9 @@
  - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
  - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
  - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
+ - [Troubleshooting](https://github.com/martinet101/ElevenClock/wiki/Troubleshooting)
+     - [Known Issues](#known-issues)
+     - [Common Problems](#common-problems))
 
 # ElevenClock
 
