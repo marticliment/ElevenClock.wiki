@@ -1,15 +1,35 @@
 ## Table of contents
- - <b>Home (You are here)</b>
-     - [Overview](#elevenclock)
-     - [How does it work (Nerd section)](#how-does-it-work-nerd-section)
-     - [Third-party libraries](#third-party-libraries)
- - [Documentation](https://github.com/martinet101/ElevenClock/wiki/Documentation)
- - [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)
- - [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
- - [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
- - [Troubleshooting](https://github.com/martinet101/ElevenClock/wiki/Troubleshooting)
-     - [Known Issues](#known-issues)
-     - [Common Problems](#common-problems))
+
+ 1. <b>Home (You are here)</b><br>
+    - [Overview](#elevenclock)<br>
+    - [How does it work (Nerd section)](#how-does-it-work-nerd-section)<br>
+    - [Third-party libraries](#third-party-libraries)
+ 2. [Documentation](https://github.com/martinet101/ElevenClock/wiki/Documentation)<br>
+    - [Overview](#documentation)<br>
+    - [The actual clock](#the-actual-clock)<br>
+    - [Time formats](#time-formats)<br>
+    - [Clock UI](#clock-ui)<br>
+    - [Notification counter and focus assistant](#notification-counter-and-focus-assistant)<br>
+    - [Clock's context menu](#clocks-context-menu)<br>
+ 3. [Installation](https://github.com/martinet101/ElevenClock/wiki/Installation)<br>
+    - [Overview](#elevenclock-installation)<br>
+    - [Microsoft Store Installation](#microsoft-store-installation)<br>
+    - [Legacy Installation](#legacy-installation)<br>
+ 4. [Running and building the source code](https://github.com/martinet101/ElevenClock/wiki/source-code)
+    - [Cloning the source code](#cloning-the-source-code)
+    - [Installing dependencies](#installing-dependencies)
+    - [Running the source code](#running-the-source-code)
+    - [Building ElevenClock from source](#building-elevenclock-from-source)
+ 5. [Translating ElevenClock](https://github.com/martinet101/ElevenClock/wiki/Translating-ElevenClock)
+    - [Overview of the translation program](#translating-elevenclock)
+    - [Adding a new language](#adding-a-new-language)
+    - [Updating or improving an existing translation](#updating-or-improving-an-existing-translation)
+    - [Rules](#rules)
+    - [Supported languages](#supported-languages)
+ 6. [Troubleshooting](https://github.com/martinet101/ElevenClock/wiki/Troubleshooting)
+    - [Overview](#troubleshooting)
+    - [Known Issues](#known-issues)
+    - [Common Problems](#common-problems)
 
 # ElevenClock
 
