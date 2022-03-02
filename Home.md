@@ -43,7 +43,7 @@ This is why Elevenclock can be customized and the system clock no, and also why 
 ## Third-party libraries
 
 ElevenClock has been completely made using [Python 3.9](https://www.python.org/), and it uses some open-source libraries in order to work:
- -  [Pynput](https://github.com/moses-palmer/pynput), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
+ -  [PyAutoGui](https://github.com/asweigart/pyautogui), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
  -  [Win32mica](https://github.com/martinet101/pymica), to add the mica effect on the settings window. This module was made by me :)
  -  [PyWin32](https://github.com/mhammond/pywin32), bindings to the Win32 API, in order to detect full screen windows
  -  [PyQt5 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventualy the First Run UI
