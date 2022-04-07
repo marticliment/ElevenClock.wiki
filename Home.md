@@ -1,6 +1,6 @@
 # ElevenClock
 
-**First of all... What is Elevenclock?** ElevenClock is an aplication whose whole point is to have a customizable clock on your Windows 11 taskbars. When Microsoft's engineers were creating Windows 11, they forgot to add a clock on the secondary screen taskbar. So I did that. ElevenClock was an app designed to return this functionality, but it has evolved and it can now replace your system clock also in order to let you customize it, like in the good old days.
+**First of all... What is Elevenclock?** ElevenClock is an application whose whole point is to have a customizable clock on your Windows 11 taskbars. When Microsoft's engineers were creating Windows 11, they forgot to add a clock on the secondary screen taskbar. So I did that. ElevenClock was an app designed to return this functionality, but it has evolved and it can now replace your system clock also in order to let you customize it, like in the good old days.
 
 In other words, ElevenClock is **A customization tool for your Windows 11 clocks**
 
@@ -46,12 +46,12 @@ ElevenClock has been completely made using [Python 3.10](https://www.python.org/
  -  [PyAutoGui](https://github.com/asweigart/pyautogui), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
  -  [Win32mica](https://github.com/martinet101/pymica), to add the mica effect on the settings window. This module was made by me :)
  -  [PyWin32](https://github.com/mhammond/pywin32), bindings to the Win32 API, in order to detect full screen windows
- -  [PyQt5 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventualy the First Run UI
+ -  [PyQt5 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventually the First Run UI
  -  [Psutil](https://github.com/giampaolo/psutil), to monitor ElevenClock's memory usage and prevent memory leaks
- -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a signle .exe file
+ -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a single .exe file
  -  [PythonBlurBehind](https://github.com/Peticali/PythonBlurBehind), to give a nice acrylic background to the clock context menu
- - [Frameless Window](https://github.com/mustafaahci/FramelessWindow): Have nice dislogs and a nice frameless Settings window
- - [WNFUN](https://github.com/ionescu007/wnfun): Read the Windows Notification Facility from the Win32 api
+ - [Frameless Window](https://github.com/mustafaahci/FramelessWindow): Have nice dialogs and a nice frameless Settings window
+ - [WNFUN](https://github.com/ionescu007/wnfun): Read the Windows Notification Facility from the Win32 API
 
 
 
@@ -66,21 +66,21 @@ On this page you'll find all the information relating to ElevenClock's capabilit
 <b>This page is still under construction</b>
 
 ## The Actual Clock
-ElevenClock's actual clock is a transparent and frameless window placed where the clock should be. The window is titleless and has the _StayOnTop_ flag enabled. Additionally, it has the <kbd>Alt-F4</kbd> key press event disabled, so the user doesn't accidentally close it. The position is calculated by adding the coordenades of the screen with their size, subtracting the clock's size. If the cock is set to th top and/or to the left, the screen width or height, respectively, is omitted in the calculations. A specific value can be set to the clock's height, as well as offsets can be added to the clock's x and y values.
+ElevenClock's actual clock is a transparent and frameless window placed where the clock should be. The window is titleless and has the _StayOnTop_ flag enabled. Additionally, it has the <kbd>Alt-F4</kbd> key press event disabled, so the user doesn't accidentally close it. The position is calculated by adding the coordinates of the screen with their size, subtracting the clock's size. If the cock is set to the top and/or to the left, the screen width or height, respectively, is omitted in the calculations. A specific value can be set to the clock's height, as well as offsets can be added to the clock's x and y values.
 
 This window is being constantly raised to prevent the taskbar from displaying over it. If the taskbar has the focus (for example, when the start menu is opened), the clock remains hidden, because a focused top-level window's z-index is higher than the z-index of an unfocused top-level window. This bug _can't_ be fixed, as it is a minor issue and a fix would be difficult to implement, if not _impossible_. 
 
 ## Time formats
 The time format used in the clock is taken from windows registry and converted into a python-compatible % string (see https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes). If the user has seconds enabled, either via Windows Registry or via the Settings Window, and the time format does not contain any `s` or `ss`, a `%S` is added on the string, in a way that it shows just after the minutes.
 
-If the user has the _day of the week_ or the _week number_ features enabled, the corresponding reeference characters are added to the time format string, as well as the date or the time is removed if the user disables them. Those settings appear on the Settings Window, under _Date and time preferences_.
+If the user has the _day of the week_ or the _week number_ features enabled, the corresponding reference characters are added to the time format string, as well as the date or the time is removed if the user disables them. Those settings appear on the Settings Window, under _Date and time preferences_.
 
 The clock has a built-in thread that, every 0.1s, converts this format string to the actual machine's date and time using the python function `strftime()`, from the `datetime` module
 
 ## Clock UI
-The clock UI, as mentioned before, is based on a transparent window with a transparent background. The color of the text is set to black or white depending on the system's taskbar color scheme (read from the registry). Due to stylistic reasons, the default font, `Segoe UI Variable Display` changes from it's regular variant to its **Semib** variant if the mode is set to dark. The background, since version 2.9.2, is set to the clock's most top-left pixel color. This color is got by creating a screenshot of this specific pixel, and then extracting the RGB color. Since the clock's corners are rounded, the pixel in question has (more or less) the color of the taskbar in that region. The dynamic background can be disabled and be set to be transparent or a specific color. The font color, the font family and the font size can be customized as well. 
+The clock UI, as mentioned before, is based on a transparent window with a transparent background. The color of the text is set to black or white depending on the system's taskbar color scheme (read from the registry). Due to stylistic reasons, the default font, `Segoe UI Variable Display` changes from it's regular variant to its **Semib** variant if the mode is set to dark. The background, since version 2.9.2, is set to the clock's most top-left pixel color. This color is retrieved by creating a screenshot of this specific pixel, and then extracting the RGB color. Since the clock's corners are rounded, the pixel in question has (more or less) the color of the taskbar in that region. The dynamic background can be disabled and be set to be transparent or a specific color. The font color, the font family and the font size can be customized as well. 
 
-The hover effect is acheved with a semi-transparent widget with a less transparent border and a border radius, being shown and hidden gradually when the mouseIn and mouseOut events are triggered on the window.
+The hover effect is achieved with a semi-transparent widget with a less transparent border and a border radius, being shown and hidden gradually when the mouseIn and mouseOut events are triggered on the window.
 
 ## Notification counter and focus assistant
 If the feature is enabled, the process will check if the focus assistant is enabled, and if it is, it will show the moon displayed in the original clock. If it is not, the process will check if there are unread notifications. If the value is bigger than 0, a notification counter will be displayed. This counter imitates the Windows 11's one, by being round and following system colors.
@@ -93,10 +93,10 @@ The Clock's context menu and the system tray menu is a QMenu modified to be tran
  - Reload the clocks: _Reload all the clocks. Might be useful_
  - An unclickable entry with the clock's version
  - Restart ElevenClock: _A button to restart the whole process_
- - Hide ElevenClock: _Hide the clocks without killing the process. Clickong on the icon tray will show them again_
+ - Hide ElevenClock: _Hide the clocks without killing the process. Clicking on the icon tray will show them again_
  - Screen tools: _Tools related to the current screen clock:_
    - Blacklist this screen: _Do not show the clock on that screen anymore. This action can be reverted_
- - Task Manager: _Since MS removed the task manager shortcut, I decided to add one here. IT just opens windows task manager_
+ - Task Manager: _Since MS removed the task manager shortcut, I decided to add one here. It just opens windows task manager_
  - Adjust date and time: _This is inherited from the default windows clock. Shortcut to date and time settings_
  - Notifications settings: _This is inherited from the default windows clock. Shortcut to notification settings_
 
@@ -144,7 +144,7 @@ _You have arrived at the end of the section. [Return to top](#elevenclock)_
 # Running and building the source code
 Cloning the source code is useful to be able to test ElevenClock's source code, to debug it, to modify it, and even to build your custom ElevenClock version with your custom features or fixes. Though this steps are really intuitive and are the same that most software use, here are the detailed steps required to achieve that.
 
-If you want to clone a specific version, you can download the source code in a zip file from [Github Releases](https://github.com/martinet101/ElevenClock/releases)
+If you want to clone a specific version, you can download the source code in a zip file from [GitHub Releases](https://github.com/martinet101/ElevenClock/releases)
 
 ## Cloning the source code
 
@@ -154,7 +154,7 @@ If you want to clone a specific version, you can download the source code in a z
 ```cmd
 git clone https://github.com/martinet101/ElevenClock && cd elevenclock
 ```
-**NOTE:** If you _want_ to use **powershell**, the command would be the following:
+**NOTE:** If you _want_ to use **PowerShell**, the command would be the following:
 ```powershell
 git clone https://github.com/martinet101/ElevenClock; cd elevenclock
 ```
@@ -174,7 +174,7 @@ Python 3.10 is required to run ElevenClock. Other versions of python are **NOT**
 When Python 3.10 is installed:
 1. Open the folder where the ElevenClock source is located. Open the **ROOT** folder of the repo, **NOT** the folder where __init__.py is placed
 2. Make sure you have `pip` installed. You can see how to install pip here: https://pip.pypa.io/en/stable/installation/
-2. Open a Command Prompt or Powershell window and run:
+2. Open a Command Prompt or PowerShell window and run:
 ```powershell
 pip install -r ./requirements.txt
 ```
@@ -209,22 +209,22 @@ You can check the supported languages [here](#supported-languages)
 
 ## How does it work (Nerd section)
 
-The method ElevenClock uses to translate the UI is based on `dictionaries`, containing a reference sentence and a translated sentence. Those dictionaries are stored in python files and divided into sections, to make them easier to read and to maintain. Every languagge file codes for a different language, and every language is stored on one signle file. If a translation is missing, the program will fallback to english, providing always a readable UI for everyone. Those language files need to be registered to be used, and this is done in [languages.py](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/languages.py). The addition of language files is not dynamic in order to prevent hackers from inserting malicious `.py` files into the code.
+The method ElevenClock uses to translate the UI is based on `dictionaries`, containing a reference sentence and a translated sentence. Those dictionaries are stored in python files and divided into sections, to make them easier to read and to maintain. Every language file codes for a different language, and every language is stored on one single file. If a translation is missing, the program will fallback to English, providing always a readable UI for everyone. Those language files need to be registered to be used, and this is done in [languages.py](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/languages.py). The addition of language files is not dynamic in order to prevent hackers from inserting malicious `.py` files into the code.
 
 ## Adding a new language
 To translate ElevenClock to a new language:
 1. Download [this](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/lang/lang_sample.py) file. This file has all the language definitions.
-2. Rename so it matches the following pattern: `lang_[LANG_CODE].py`. For example, `lang_en.py` for english or `lang_ca.py` for catalan. More information about language codes can be found [Here](http://www.mathguide.de/info/tools/languagecode.html)
-3. Translate the sentences that you will find on each line. DO NOT replace the english reference strings, but rather write the translation between the quotation marks present at th end of the line. Please follow the rules established in the [Rules section](#rules) in order to provide a functional translation.
+2. Rename so it matches the following pattern: `lang_[LANG_CODE].py`. For example, `lang_en.py` for English or `lang_ca.py` for Catalan. More information about language codes can be found [Here](http://www.mathguide.de/info/tools/languagecode.html)
+3. Translate the sentences that you will find on each line. DO NOT replace the English reference strings, but rather write the translation between the quotation marks present at the end of the line. Please follow the rules established in the [Rules section](#rules) in order to provide a functional translation.
 4. When the translation job is done, you can either submit a pull request (If you know how to) or, if you don't know how to, just send me the translated file at [marticlilop@gmail.com](mailto:marticlilop@gmail.com). I'll review it and publish it with the new version.
 <br>
-Example translation: (On the left the english references which SHOULD NOT be modified. On the right the catalan translations)<br>
+Example translation: (On the left the English references which SHOULD NOT be modified. On the right the Catalan translations)<br>
 
 ![image](https://user-images.githubusercontent.com/53119851/138136366-6e340c02-a94b-477f-b0c2-c892f2acd044.png)
 
 
 ## Updating or improving an existing translation
-1. Go to [this](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/lang/) folder and download language file which corresponds to the languge you want to update.
+1. Go to [this](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/lang/) folder and download language file which corresponds to the language you want to update.
 2. Translate every non-translated sentence in between the quotation marks that you will find at the very end of every line. The non-translated sentences will be at the top of the document. Please follow the rules established in the [Rules section](#rules) in order to provide a functional translation.
 3. In order to publish changes, you can either submit a pull request (If you know how to) or, if you don't know how to, just send me the updated file at [marticlilop@gmail.com](mailto:marticlilop@gmail.com). I'll review it and publish it with the new version.
 
