@@ -254,8 +254,8 @@ Example translation: (On the left the english references which SHOULD NOT be mod
  - Korean
  - Latvian
  - Lithuanian
- - Norwegian
- - Nynorsk 
+ - Norwegian (bokmål)
+ - Norwegian (nynorsk)
  - Polish
  - Portuguese (Brazil)
  - Portuguese (Portugal)
