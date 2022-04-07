@@ -265,6 +265,7 @@ Example translation: (On the left the English references which SHOULD NOT be mod
  - Slovak
  - Spanish
  - Swedish
+ - Thai
  - Traditional Chinese (Taiwan)
  - Turkish
  - Ukranian
