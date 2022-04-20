@@ -282,6 +282,10 @@ _You have arrived at the end of the section. [Return to top](#elevenclock)_
 Here you will find information related to error solving and similar.
 
 ## Known Issues
+ - **ElevenClock overlays the battery/volume icon in the taskbar**<br>
+    The best solution here is to set a smaller font size, since ElevenClock is a simple overlay and can't interact with other taskbar elements.
+
+
  - **ElevenClock shows a weird font overlapping characters like the `T` and the `u` on Tuesday**<br>
     This is because Qt's Font Kerning is broken with Variable fonts. A possible solution could be setting a custom font from the settings window
 
