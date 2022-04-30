@@ -32,6 +32,8 @@ In other words, ElevenClock is **A customization tool for your Windows 11 clocks
  6. [Troubleshooting](#troubleshooting)
     - [Known Issues](#known-issues)
     - [Common Problems](#common-problems)
+ 7. [Help](#help)
+    - [Network Time](#network-time)
 
 ## How does it work (Nerd Section)
 Since Microsoft does not allow third-party programs to modify any taskbar section to prevent people from tweaking Windows 11, using an app like [T-Clock](https://github.com/White-Tiger/T-Clock) wouldn't have worked, because the taskbar has been entirely rewritten <b>without room for the modifications.</b>. But there are alternatives if we realize that the taskbar is nothing more than a <b>borderless frameless window set to stay on the top</b>: 
@@ -325,3 +327,24 @@ A: Just restart ElevenClock (Right-click clock -> Restart ElevenClock)<br>
 
 **Q: The main clock does not get modified when enabling seconds, etc.**<br>
 A: Enable `Show the clock on the primary screen` on the settings window, under `Clock Settings`
+
+# Help
+
+Here you will find information relating to advanced features and jow do they work
+
+## Network time
+
+From version 3.5 and above, ElevenClock has now the abiilty to fetch the time from the internet rather that from the computer. This feature allows the user to view the time from virtually any part of the world. To do so, the feature `Enable atomci clock-based internet time` must be enabled.
+![image](https://user-images.githubusercontent.com/53119851/166108880-811b013d-a72f-4322-808e-c9ea6b8d6752.png)
+Then, a valid URL will need to be pasted in the adjacent text box. The vald urls are from the follwoing websites:
+ - World Time Api [https://worldtimeapi.org/](https://worldtimeapi.org/)
+   - Valid URLs: `http://worldtimeapi.org/api/timezone/:area/:location[/:region]` (Note that `:region` is optional)
+     - Example URL: `http://worldtimeapi.org/api/timezone/America/Argentina/Salta`
+     - More examples [here](https://worldtimeapi.org/pages/examples)
+
+ - World Clock Api [http://worldclockapi.com/](http://worldclockapi.com/)
+   - Valid URLs: `http://worldclockapi.com/api/json/:area/:location`
+     - Example URL: `http://worldclockapi.com/api/json/europe/london`
+     - More info [here](http://worldclockapi.com/)
+
+
