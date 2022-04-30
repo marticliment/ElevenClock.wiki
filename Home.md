@@ -335,7 +335,7 @@ Here you will find information relating to advanced features and jow do they wor
 ## Network time
 
 From version 3.5 and above, ElevenClock has now the abiilty to fetch the time from the internet rather that from the computer. This feature allows the user to view the time from virtually any part of the world. To do so, the feature `Enable atomci clock-based internet time` must be enabled.
-![image](https://user-images.githubusercontent.com/53119851/166108880-811b013d-a72f-4322-808e-c9ea6b8d6752.png)
+![image](https://user-images.githubusercontent.com/53119851/166108880-811b013d-a72f-4322-808e-c9ea6b8d6752.png)<br>
 Then, a valid URL will need to be pasted in the adjacent text box. The vald urls are from the follwoing websites:
  - World Time Api [https://worldtimeapi.org/](https://worldtimeapi.org/)
    - Valid URLs: `http://worldtimeapi.org/api/timezone/:area/:location[/:region]` (Note that `:region` is optional)
@@ -347,4 +347,4 @@ Then, a valid URL will need to be pasted in the adjacent text box. The vald urls
      - Example URL: `http://worldclockapi.com/api/json/europe/london`
      - More info [here](http://worldclockapi.com/)
 
-
+The *Internet sync frequency* option will determine the interval of time that ElevenClock must wait before syncing the time again
