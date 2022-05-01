@@ -133,7 +133,7 @@ This install method is useful when you want to install ElevenClock on a computer
 
  2. Bypass Windows Defender Smartscreen by clicking on <kbd>More Info</kbd> and then on <kbd>Run anyway</kbd><br>
      ![Defender Smart Screen Installation Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen1.jpg?raw=true)&nbsp;![Defender Smart Screen Run Anyway Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen2.jpg?raw=true)<br><br>
- 3. Install the program as normal:<br>![Installer](https://github.com/martinet101/ElevenClock/blob/main/media/elevenclock_7.png?raw=true)<br><br>
+ 3. Install the program as normal:<br>![image](https://user-images.githubusercontent.com/53119851/166157099-0b67198b-9075-4e27-a9ef-6b98d9c229ba.png)<br><br>
  4. The clock should start automatically when the installation is finished.
 
 
