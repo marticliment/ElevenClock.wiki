@@ -304,6 +304,9 @@ Here you will find information related to error solving and similar.
 **Q: Something is not working as intended / ElevenClock is crashing**<br>
 A: Reset ElevenClock. To do that, if you can launch ElevenClock Settings, scroll down to `Debugging information` and click on `Reset`. If ElevenClock is not launching or crashes, remove the folder named `.elevenclock` in your user directory.<br>
 
+**Q: ElevenClock does not show where it should on multi-gpu systems (with iGPU and dGPU)**<br>
+A: On windows performance settings, force ElevenClock to use the Power Saving GPU (usually your intel or amd integrated graphics chip.). More info on how to do this [here](https://gearupwindows.com/how-to-assign-a-gpu-to-an-application-on-windows-11/)<br>
+
 **Q: The clock shows misplaced/blurry**<br>
 A: Please follow the instructions detailed [in this discussion](https://github.com/martinet101/ElevenClock/issues/409#issuecomment-1001066088)
 
