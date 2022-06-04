@@ -300,6 +300,9 @@ Here you will find information related to error solving and similar.
  - **Clicking the clock opens the PowerToys mute button instead of the calendar**<br>
     You will need to change the key combination for the PowerToys mute menu to <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd> or something similar to avoid interferences
 
+ - **%Z and %z symbols are not working on the custom date and time format.**<br>
+    Yes, they are not meant to. This is a misexplanation on [Python's datetime documentation](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes). More info [on this comment](https://github.com/robotframework/robotframework/issues/3766#issuecomment-732951221)
+
 ## Common Problems
 **Q: Something is not working as intended / ElevenClock is crashing**<br>
 A: Reset ElevenClock. To do that, if you can launch ElevenClock Settings, scroll down to `Debugging information` and click on `Reset`. If ElevenClock is not launching or crashes, remove the folder named `.elevenclock` in your user directory.<br>
