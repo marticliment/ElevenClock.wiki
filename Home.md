@@ -25,8 +25,7 @@ In other words, ElevenClock is **A customization tool for your Windows 11 clocks
     - [Running the source code](#running-the-source-code)
     - [Building ElevenClock from source](#building-elevenclock-from-source)
  5. [Translating ElevenClock](#translating-elevenclock)
-    - [Adding a new language](#adding-a-new-language)
-    - [Updating or improving an existing translation](#updating-or-improving-an-existing-translation)
+    - [Contributing](#contributing)
     - [Rules](#rules)
     - [Supported languages](#supported-languages)
  6. [Troubleshooting](#troubleshooting)
@@ -209,6 +208,32 @@ Since ElevenClock is an app that wants to reach every single person in the world
 
 You can check the supported languages [here](#supported-languages). If you want to add a new language, drop an e-mail at [marticlilop@gmail.com](mailto:marticlilop@gmail.com)
 
+## How does it work (Nerd section)
+
+The method ElevenClock uses to translate the UI is based on JSONs, containing a reference sentence and a translated sentence. Every language file codes for a different language, and every language is stored on one single file. If a translation is missing, the program will fallback to English, providing always a readable UI for everyone. Those language files need to be registered to be used, and this is done in [languages.py](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/languages.py).
+
+## Contributing
+
+Either if you want to update an already existing language or you want to create a new one, the steps are the same:
+1. Log in or create an account in [Tolgee](https://app.tolgee.io/projects/). You can log in with GitHub, if you prefer.
+
+![image](https://user-images.githubusercontent.com/53119851/172662695-2842c827-6a03-482a-9264-c17c31382251.png)
+
+2. E-mail me to [marticlilop@gmail.com](mailto:marticlilop@gmail.com) with the following information: the mail you used for registration and the languages where you are willing to contribute.
+
+3. I'll accept you (or not hehe) and you'll find the ElevenClock project in your [dashboard](https://app.tolgee.io/projects/)
+![image](https://user-images.githubusercontent.com/53119851/172662758-a5b766d2-81cc-454b-90fb-f3abf6def65e.png)
+
+4. Now select the language you want to translate
+![image](https://user-images.githubusercontent.com/53119851/172663274-614b8363-ba0f-4841-ab7c-6320aa496853.png)
+
+5. To make things easier, you can filter the untranslated strings
+![image](https://user-images.githubusercontent.com/53119851/172664131-a79ed8a5-4c2f-4b2d-823c-bdfb142ec48c.png)
+
+6. You can then start translating. The changes will be included with the next ElevenClock release.
+![image](https://user-images.githubusercontent.com/53119851/172664301-1935d61f-ed16-47e9-98e4-860eab4e13a8.png)
+
+
 The new info is going to be available soon
 
 <details>
@@ -235,14 +260,12 @@ Example translation: (On the left the English references which SHOULD NOT be mod
 2. Translate every non-translated sentence in between the quotation marks that you will find at the very end of every line. The non-translated sentences will be at the top of the document. Please follow the rules established in the [Rules section](#rules) in order to provide a functional translation.
 3. In order to publish changes, you can either submit a pull request (If you know how to) or, if you don't know how to, just send me the updated file at [marticlilop@gmail.com](mailto:marticlilop@gmail.com). I'll review it and publish it with the new version.
 
+</details>
+
 ## Rules:
  - Make sure **not to modify the original strings**. If this happened the translation wouldn't work at all.
  - Make sure to add any final stop/colon/semicolon/hyphen/etc.
  - Make sure to add the {0} symbols, since they code for variable values
- - If  you are creating a new translation, you can give you credits in a specific place (marked in the file). If you update a language file, you can also add your credits but without removing the previous one. Thi could be achieved by writing something like "Translated to Catalan by @user1 and @user2"!<br>
-![image](https://user-images.githubusercontent.com/53119851/138136413-41046a99-f5e6-434f-8cea-7e85ee0b6238.png)
-
-</details>
 
 ## Supported languages
  - Arabic
