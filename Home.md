@@ -233,9 +233,6 @@ Either if you want to update an already existing language or you want to create 
 6. You can then start translating. The changes will be included with the next ElevenClock release.
 ![image](https://user-images.githubusercontent.com/53119851/172664301-1935d61f-ed16-47e9-98e4-860eab4e13a8.png)
 
-
-The new info is going to be available soon
-
 <details>
   <summary>The translation program is changing. The OLD documentation as of 8/6/2022 (source code version 3.6.0-beta) can be found here</summary>
   
