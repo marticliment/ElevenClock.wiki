@@ -207,8 +207,13 @@ _You have arrived at the end of the section. [Return to top](#elevenclock)_
 # Translating ElevenClock
 Since ElevenClock is an app that wants to reach every single person in the world running Windows 11, on issue [#111](https://github.com/martinet101/ElevenClock/issues/111) it was requested to add this feature. And here we are. On this page you will find useful information about how does the ElevenClock translation program works and how to participate on it, because anyone can contribute here!
 
-You can check the supported languages [here](#supported-languages)
+You can check the supported languages [here](#supported-languages). If you want to add a new language, drop an e-mail at [marticlilop@gmail.com](mailto:marticlilop@gmail.com)
 
+The new info is going to be available soon
+
+<details>
+  <summary>The translation program is changing. The OLD documentation as of 8/6/2022 (source code version 3.6.0-beta) can be found here</summary>
+  
 ## How does it work (Nerd section)
 
 The method ElevenClock uses to translate the UI is based on `dictionaries`, containing a reference sentence and a translated sentence. Those dictionaries are stored in python files and divided into sections, to make them easier to read and to maintain. Every language file codes for a different language, and every language is stored on one single file. If a translation is missing, the program will fallback to English, providing always a readable UI for everyone. Those language files need to be registered to be used, and this is done in [languages.py](https://github.com/martinet101/ElevenClock/blob/main/elevenclock/languages.py). The addition of language files is not dynamic in order to prevent hackers from inserting malicious `.py` files into the code.
@@ -236,6 +241,8 @@ Example translation: (On the left the English references which SHOULD NOT be mod
  - Make sure to add the {0} symbols, since they code for variable values
  - If  you are creating a new translation, you can give you credits in a specific place (marked in the file). If you update a language file, you can also add your credits but without removing the previous one. Thi could be achieved by writing something like "Translated to Catalan by @user1 and @user2"!<br>
 ![image](https://user-images.githubusercontent.com/53119851/138136413-41046a99-f5e6-434f-8cea-7e85ee0b6238.png)
+
+</details>
 
 ## Supported languages
  - Arabic
