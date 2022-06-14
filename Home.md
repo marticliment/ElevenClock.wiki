@@ -319,7 +319,8 @@ Here you will find information related to error solving and similar.
     This is because Qt's Font Kerning is broken with Variable fonts. A possible solution could be setting a custom font from the settings window
 
  - **The clock flashes when clicking the taskbar or hides when opening the start menu**<br>
-    This happend because of Microsoft's z-index policy, where a focused window (in this case the taskbar) cannot be overlapped by an unfocused window (the clock). The clock will show again when the taskbar loses focus. 
+    This happend because of Microsoft's z-index policy, where a focused window (in this case the taskbar) cannot be overlapped by an unfocused window
+ (the clock). The clock will show again when the taskbar loses focus. 
 
  - **Clicking the clock in a secondary screen shows the calendar in the main monitor**<br>
     Yes, this happens and can't be fixed. Best we can do is hope that Microsoft enables a multi-monitor calendar at some point.
@@ -329,6 +330,10 @@ Here you will find information related to error solving and similar.
 
  - **%Z and %z symbols are not working on the custom date and time format.**<br>
     Yes, they are not meant to. This is a misexplanation on [Python's datetime documentation](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes). More info [on this comment](https://github.com/robotframework/robotframework/issues/3766#issuecomment-732951221)
+
+ - **Bold fonts are not working**<br>
+    Yes, they don't work. I dont know why, but I couldn't get bold fonts to work. This issue is present in other Qt-made apps, so i guess it is Qt's bug. 
+
 
 ## Common Problems
 **Q: Something is not working as intended / ElevenClock is crashing**<br>
