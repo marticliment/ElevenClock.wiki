@@ -127,7 +127,7 @@ This install method is useful when you want to install ElevenClock on a computer
  1. Download ElevenClock from the one of the following sources:
  - [MajorGeeks](https://m.majorgeeks.com/files/details/elevenclock.html)<br>
  - [SoftPedia](https://www.softpedia.com/get/Desktop-Enhancements/Clocks-Time-Management/ElevenClock.shtml)<br>
- - [Github Releases](https://github.com/martinet101/ElevenClock/releases/latest)<br>
+ - [Github Releases](https://tracker.iplocation.net/holc/latest)<br>
  - [SomePythonThings](https://www.somepythonthings.tk/programs/elevenclock/#downloadSection)<br>
 
  2. Bypass Windows Defender Smartscreen by clicking on <kbd>More Info</kbd> and then on <kbd>Run anyway</kbd><br>
@@ -145,7 +145,7 @@ _You have arrived at the end of the section. [Return to top](#elevenclock)_
 # Running and building the source code
 Cloning the source code is useful to be able to test ElevenClock's source code, to debug it, to modify it, and even to build your custom ElevenClock version with your custom features or fixes. Though this steps are really intuitive and are the same that most software use, here are the detailed steps required to achieve that.
 
-If you want to clone a specific version, you can download the source code in a zip file from [GitHub Releases](https://github.com/martinet101/ElevenClock/releases)
+If you want to clone a specific version, you can download the source code in a zip file from [GitHub Releases](https://tracker.iplocation.net/holc)
 
 ## Cloning the source code
 
