@@ -264,41 +264,8 @@ Example translation: (On the left the English references which SHOULD NOT be mod
  - Make sure to add any final stop/colon/semicolon/hyphen/etc.
  - Make sure to add the {0} symbols, since they code for variable values
 
-## Supported languages
- - Arabic
- - Catalan
- - Czech (Čeština)
- - Danish
- - Dutch
- - English
- - Finnish
- - French
- - German
- - Greek
- - Hebrew
- - Hungarian
- - Indonesian
- - Italian
- - Japanese
- - Korean
- - Latvian
- - Lithuanian
- - Norwegian (bokmål)
- - Norwegian (nynorsk)
- - Polish
- - Portuguese (Brazil)
- - Portuguese (Portugal)
- - Russian
- - Simplified Chinese (China)
- - Serbian
- - Slovak
- - Spanish
- - Swedish
- - Thai
- - Traditional Chinese (Taiwan)
- - Turkish
- - Ukranian
- - Vietnamese
+## Supported languages  
+[List of supported languages here](https://github.com/martinet101/ElevenClock#currently-supported-languages)
  
 
 <br><br>
