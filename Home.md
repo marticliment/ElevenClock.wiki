@@ -335,7 +335,7 @@ A: Enable `Show the clock on the primary screen` on the settings window, under `
 
 # Help
 
-Here you will find information relating to advanced features and jow do they work
+Here you will find information relating to advanced features and how do they work
 
 ## Network time
 
