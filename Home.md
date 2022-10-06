@@ -128,7 +128,6 @@ This install method is useful when you want to install ElevenClock on a computer
  - [MajorGeeks](https://m.majorgeeks.com/files/details/elevenclock.html)<br>
  - [SoftPedia](https://www.softpedia.com/get/Desktop-Enhancements/Clocks-Time-Management/ElevenClock.shtml)<br>
  - [Github Releases](https://github.com/martinet101/ElevenClock/releases/latest)<br>
- - [SomePythonThings](https://www.somepythonthings.tk/programs/elevenclock/#downloadSection)<br>
 
  2. Bypass Windows Defender Smartscreen by clicking on <kbd>More Info</kbd> and then on <kbd>Run anyway</kbd><br>
      ![Defender Smart Screen Installation Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen1.jpg?raw=true)&nbsp;![Defender Smart Screen Run Anyway Screen](https://github.com/martinet101/ElevenClock/blob/main/media/smartscreen2.jpg?raw=true)<br><br>
@@ -164,7 +163,7 @@ git clone https://github.com/martinet101/ElevenClock; cd elevenclock
 
 ### Clone manually
 1. Open a browser and download the [source code](https://github.com/martinet101/ElevenClock/archive/refs/heads/main.zip).
-2. Extract the files into a new folder. To do this, you can use any zip extractor, such as 7-zip, Winzip, etc... Or even [SomePythonThings Zip Manager](https://somepythonthings-zip-manager-64bit.uptodown.com/windows) (haha little spam for you)
+2. Extract the files into a new folder. To do this, you can use any zip extractor, such as 7-zip, Winzip, etc...
 <br><br>
 
 ## Installing dependencies
