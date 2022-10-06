@@ -127,7 +127,7 @@ This install method is useful when you want to install ElevenClock on a computer
  1. Download ElevenClock from the one of the following sources:
  - [MajorGeeks](https://m.majorgeeks.com/files/details/elevenclock.html)<br>
  - [SoftPedia](https://www.softpedia.com/get/Desktop-Enhancements/Clocks-Time-Management/ElevenClock.shtml)<br>
- - [Github Releases](https://tracker.iplocation.net/holc/latest)<br>
+ - [Github Releases](https://github.com/martinet101/ElevenClock/releases/latest)<br>
  - [SomePythonThings](https://www.somepythonthings.tk/programs/elevenclock/#downloadSection)<br>
 
  2. Bypass Windows Defender Smartscreen by clicking on <kbd>More Info</kbd> and then on <kbd>Run anyway</kbd><br>
