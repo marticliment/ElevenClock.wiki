@@ -332,6 +332,9 @@ A: Just restart ElevenClock (Right-click clock -> Restart ElevenClock)<br>
 **Q: The main clock does not get modified when enabling seconds, etc.**<br>
 A: Enable `Show the clock on the primary screen` on the settings window, under `Clock Settings`
 
+**Q: ElevenClock quits soon after bring ran on startup.**<br>
+A: Check out if the solution explained [in this post](https://github.com/martinet101/ElevenClock/issues/1017#issuecomment-1319088756) helps you: 
+
 # Help
 
 Here you will find information relating to advanced features and how do they work
