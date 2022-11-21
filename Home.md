@@ -47,7 +47,7 @@ ElevenClock has been completely made using [Python 3.10](https://www.python.org/
  -  [PyAutoGui](https://github.com/asweigart/pyautogui), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
  -  [Win32mica](https://github.com/martinet101/pymica), to add the mica effect on the settings window. This module was made by me :)
  -  [PyWin32](https://github.com/mhammond/pywin32), bindings to the Win32 API, in order to detect full screen windows
- -  [PyQt5 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventually the First Run UI
+ -  [PyQt6 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventually the First Run UI
  -  [Psutil](https://github.com/giampaolo/psutil), to monitor ElevenClock's memory usage and prevent memory leaks
  -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a single .exe file
  -  [PythonBlurBehind](https://github.com/Peticali/PythonBlurBehind), to give a nice acrylic background to the clock context menu
