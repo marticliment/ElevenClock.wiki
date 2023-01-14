@@ -346,7 +346,8 @@ From version 3.5 and above, ElevenClock has now the abiilty to fetch the time fr
 Then, a valid URL will need to be pasted in the adjacent text box. The vald urls are from the follwoing websites:
  - World Time Api [https://worldtimeapi.org/](https://worldtimeapi.org/)
    - Valid URLs: `http://worldtimeapi.org/api/timezone/:area/:location[/:region]` (Note that `:region` is optional)
-     - Example URL: `http://worldtimeapi.org/api/timezone/America/Argentina/Salta`
+     - Location Example URL: `http://worldtimeapi.org/api/timezone/America/Argentina/Salta`
+     - Timezone example URL: `https://worldtimeapi.org/api/timezone/Etc/GMT-1`. (Change the `GMT-1` for `GMT+5` or whatever you need)
      - More examples [here](https://worldtimeapi.org/pages/examples)
 
  - World Clock Api [http://worldclockapi.com/](http://worldclockapi.com/)
