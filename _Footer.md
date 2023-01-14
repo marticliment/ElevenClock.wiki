@@ -1,1 +1,1 @@
-<b>[ElevenClock](https://github.com/martinet101/ElevenClock) - Made with ❤️ by [Martí Climent](https://github.com/martinet101)<b>
+<b>[ElevenClock](https://github.com/marticliment/ElevenClock) - Made with ❤️ by [Martí Climent](https://github.com/marticliment)<b>
