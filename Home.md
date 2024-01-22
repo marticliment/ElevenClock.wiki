@@ -231,7 +231,7 @@ Either if you want to update an already existing language or you want to create 
 
 6. You can then start translating. The changes will be included with the next ElevenClock release.
 ![image](https://user-images.githubusercontent.com/53119851/172664301-1935d61f-ed16-47e9-98e4-860eab4e13a8.png)
-
+<!--
 <details>
   <summary>The translation program is changing. The OLD documentation as of 8/6/2022 (source code version 3.6.0-beta) can be found here</summary>
   
@@ -257,9 +257,9 @@ Example translation: (On the left the English references which SHOULD NOT be mod
 3. In order to publish changes, you can either submit a pull request (If you know how to) or, if you don't know how to, just send me the updated file at [marticlilop@gmail.com](mailto:marticlilop@gmail.com). I'll review it and publish it with the new version.
 
 </details>
+-->
 
 ## Rules:
- - Make sure **not to modify the original strings**. If this happened the translation wouldn't work at all.
  - Make sure to add any final stop/colon/semicolon/hyphen/etc.
  - Make sure to add the {0} symbols, since they code for variable values
 
